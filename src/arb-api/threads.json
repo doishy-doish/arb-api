@@ -1,43 +1,12 @@
 {
- "updated": "2026-12-06T03:17:18.616Z",
- "source": "auto-refresh 2026-12-06T03:17Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
+ "updated": "2026-12-06T13:35:30.229Z",
+ "source": "auto-refresh 2026-12-06T13:35Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
  "gasAssumptions": {
   "bsc": 0.05,
   "note": "CEX withdrawal/network fees are NOT in nets - verify per-coin fee at execution; $1 NonKYC USDT flat alone is 20% at $5, 2% at $50, 1% at $100.",
   "solana": 0.01
  },
- "threads": [
-  {
-   "id": "trump-dex-nk",
-   "dir": "DEX->NK",
-   "buy": "Solana DEX TRUMP/USDC ~0.7414552117 ($5.3M pool)",
-   "sell": "NonKYC TRUMP/USDT bid 0.74690",
-   "edgeBp": 23,
-   "edgeNote": "net of ~0.3% swap + $0.01 Solana gas x2 + 0.2% NonKYC taker; funds STAY on NonKYC (no $1 USDT withdrawal in stay-nets)",
-   "minGate": "none known - dust-friendly Solana side",
-   "doors": {
-    "nkDepositActive": true,
-    "nkDepositMin": "UNKNOWN - confirm dust acceptance before sizing"
-   },
-   "capUSD": 100,
-   "capNote": "pool impact <0.01% at $100",
-   "transferFee": "$0.01 Solana deposit, included in nets. $1 NonKYC USDT withdrawal shown separately.",
-   "sizes": {
-    "5": {
-     "stayNet": "+0.00",
-     "withdrawNet": "-1.00"
-    },
-    "50": {
-     "stayNet": "+0.11",
-     "withdrawNet": "-0.89"
-    },
-    "100": {
-     "stayNet": "+0.22",
-     "withdrawNet": "-0.78"
-    }
-   }
-  }
- ],
+ "threads": [],
  "killedCount": 14,
  "excluded": {
   "fossils": [
@@ -60,11 +29,6 @@
    "PYTH +35bp ticker dies under VWAP at $50 (avg 0.06598 vs 0.06506 top)"
   ],
   "decayed": [
-   "RENDER IX->NK decayed to -155bp",
-   "CRV IX->NK decayed to -55bp",
-   "RENDER IX->NK decayed to -111bp",
-   "TRUMP KB->NK decayed to -3bp",
-   "TRUMP DEX->NK decayed to -7bp",
    "CRV IX->NK decayed to -130bp",
    "RENDER IX->NK decayed to -343bp",
    "S IX->NK decayed to -115bp",
@@ -79,7 +43,12 @@
    "RENDER IX->NK decayed to -236bp",
    "S IX->NK decayed to -234bp",
    "TRUMP KB->NK decayed to -6bp",
-   "CRV IX->NK decayed to -87bp"
+   "CRV IX->NK decayed to -87bp",
+   "RENDER IX->NK decayed to -188bp",
+   "S IX->NK decayed to -231bp",
+   "TRUMP KB->NK decayed to -186bp",
+   "TRUMP DEX->NK decayed to -197bp",
+   "CRV IX->NK decayed to -114bp"
   ],
   "noExitMicros": [
    "Dex-Trade 11 micro-caps, no shared assets with any deep venue",
