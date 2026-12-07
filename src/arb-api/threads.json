@@ -1,97 +1,12 @@
 {
- "updated": "2026-12-06T21:54:41.336Z",
- "source": "auto-refresh 2026-12-06T21:54Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
+ "updated": "2026-12-07T03:32:36.964Z",
+ "source": "auto-refresh 2026-12-07T03:32Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
  "gasAssumptions": {
   "bsc": 0.05,
   "note": "CEX withdrawal/network fees are NOT in nets - verify per-coin fee at execution; $1 NonKYC USDT flat alone is 20% at $5, 2% at $50, 1% at $100.",
   "solana": 0.01
  },
- "threads": [
-  {
-   "id": "render-ix-nk",
-   "dir": "IX->NK",
-   "buy": "Icrypex RENDER/USDT ask (book VWAP)",
-   "sell": "NonKYC RENDER/USDT bid 1.08000",
-   "edgeBp": 19,
-   "edgeNote": "net of 0.35% Icrypex taker + 0.2% NonKYC taker, ex-transfer",
-   "minGate": "20 RENDER (~$32) Icrypex minWd - blocks $5 and $10",
-   "doors": {
-    "ixDeposit": true,
-    "ixWithdraw": true,
-    "nkDepositAssumedOpen": "UNVERIFIED - confirm before sizing"
-   },
-   "capUSD": 87,
-   "capNote": "5% of NonKYC book; sized nets use live book VWAP",
-   "transferFee": "UNKNOWN - verify RENDER network fee before sizing",
-   "sizes": {
-    "50": {
-     "in": 50,
-     "net": "+0.10"
-    },
-    "87": {
-     "in": 87,
-     "net": "+0.17"
-    }
-   }
-  },
-  {
-   "id": "trump-kb-nk",
-   "dir": "KB->NK",
-   "buy": "KoinBX TRUMP/USDT ask (book VWAP)",
-   "sell": "NonKYC TRUMP/USDT bid 0.75719",
-   "edgeBp": 91,
-   "edgeNote": "net of 0.25% KoinBX taker + 0.2% NonKYC taker, ex-transfer",
-   "minGate": "8.87 TRUMP (~$9.90) KoinBX minWd - blocks $5",
-   "doors": {
-    "kbxDeposit": true,
-    "kbxWithdraw": true,
-    "nkDepositAssumedOpen": "UNVERIFIED - confirm before sizing"
-   },
-   "capUSD": 100,
-   "capNote": "VWAP holds to $100",
-   "transferFee": "UNKNOWN - TRUMP Solana transfer expected ~$0.01. Verify before sizing.",
-   "sizes": {
-    "50": {
-     "in": 50,
-     "net": "+0.45"
-    },
-    "100": {
-     "in": 100,
-     "net": "+0.86"
-    }
-   }
-  },
-  {
-   "id": "trump-dex-nk",
-   "dir": "DEX->NK",
-   "buy": "Solana DEX TRUMP/USDC ~0.7459218844 ($5.3M pool)",
-   "sell": "NonKYC TRUMP/USDT bid 0.75719",
-   "edgeBp": 100,
-   "edgeNote": "net of ~0.3% swap + $0.01 Solana gas x2 + 0.2% NonKYC taker; funds STAY on NonKYC (no $1 USDT withdrawal in stay-nets)",
-   "minGate": "none known - dust-friendly Solana side",
-   "doors": {
-    "nkDepositActive": true,
-    "nkDepositMin": "UNKNOWN - confirm dust acceptance before sizing"
-   },
-   "capUSD": 100,
-   "capNote": "pool impact <0.01% at $100",
-   "transferFee": "$0.01 Solana deposit, included in nets. $1 NonKYC USDT withdrawal shown separately.",
-   "sizes": {
-    "5": {
-     "stayNet": "+0.04",
-     "withdrawNet": "-0.96"
-    },
-    "50": {
-     "stayNet": "+0.49",
-     "withdrawNet": "-0.51"
-    },
-    "100": {
-     "stayNet": "+0.99",
-     "withdrawNet": "-0.01"
-    }
-   }
-  }
- ],
+ "threads": [],
  "killedCount": 14,
  "excluded": {
   "fossils": [
@@ -114,11 +29,6 @@
    "PYTH +35bp ticker dies under VWAP at $50 (avg 0.06598 vs 0.06506 top)"
   ],
   "decayed": [
-   "S IX->NK decayed to -115bp",
-   "TRUMP KB->NK decayed to -155bp",
-   "TRUMP DEX->NK decayed to -165bp",
-   "CRV IX->NK decayed to -91bp",
-   "RENDER IX->NK decayed to -163bp",
    "S IX->NK decayed to -199bp",
    "TRUMP KB->NK decayed to -138bp",
    "TRUMP DEX->NK decayed to -218bp",
@@ -133,7 +43,12 @@
    "TRUMP DEX->NK decayed to -197bp",
    "CRV IX->NK decayed to -114bp",
    "S IX->NK decayed to -260bp",
-   "CRV IX->NK decayed to -178bp"
+   "CRV IX->NK decayed to -178bp",
+   "RENDER IX->NK decayed to -55bp",
+   "S IX->NK decayed to -194bp",
+   "TRUMP KB->NK decayed to -35bp",
+   "TRUMP DEX->NK decayed to -31bp",
+   "CRV IX->NK decayed to -163bp"
   ],
   "noExitMicros": [
    "Dex-Trade 11 micro-caps, no shared assets with any deep venue",
