@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T11:33:12.731Z",
- "source": "auto-refresh 2026-12-15T11:33Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
+ "updated": "2026-12-16T05:58:38.151Z",
+ "source": "auto-refresh 2026-12-16T05:58Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
  "gasAssumptions": {
   "bsc": 0.05,
   "note": "CEX withdrawal/network fees are NOT in nets - verify per-coin fee at execution; $1 NonKYC USDT flat alone is 20% at $5, 2% at $50, 1% at $100.",
@@ -11,8 +11,8 @@
    "id": "render-ix-nk",
    "dir": "IX->NK",
    "buy": "Icrypex RENDER/USDT ask (book VWAP)",
-   "sell": "NonKYC RENDER/USDT bid 1.04749",
-   "edgeBp": 324,
+   "sell": "NonKYC RENDER/USDT bid 1.00216",
+   "edgeBp": 149,
    "edgeNote": "net of 0.35% Icrypex taker + 0.2% NonKYC taker, ex-transfer",
    "minGate": "20 RENDER (~$32) Icrypex minWd - blocks $5 and $10",
    "doors": {
@@ -26,11 +26,11 @@
    "sizes": {
     "50": {
      "in": 50,
-     "net": "+1.62"
+     "net": "+0.75"
     },
     "87": {
      "in": 87,
-     "net": "+2.82"
+     "net": "+1.30"
     }
    }
   }
@@ -57,10 +57,6 @@
    "PYTH +35bp ticker dies under VWAP at $50 (avg 0.06598 vs 0.06506 top)"
   ],
   "decayed": [
-   "RENDER IX->NK decayed to -227bp",
-   "S IX->NK decayed to -111bp",
-   "TRUMP KB->NK decayed to -76bp",
-   "TRUMP DEX->NK decayed to -86bp",
    "CRV IX->NK decayed to -200bp",
    "RENDER IX->NK decayed to -267bp",
    "S IX->NK decayed to -33bp",
@@ -76,7 +72,11 @@
    "S IX->NK decayed to -78bp",
    "TRUMP KB->NK decayed to -311bp",
    "TRUMP DEX->NK decayed to -321bp",
-   "CRV IX->NK decayed to -286bp"
+   "CRV IX->NK decayed to -286bp",
+   "S IX->NK decayed to -89bp",
+   "TRUMP KB->NK decayed to -318bp",
+   "TRUMP DEX->NK decayed to -278bp",
+   "CRV IX->NK decayed to -25bp"
   ],
   "noExitMicros": [
    "Dex-Trade 11 micro-caps, no shared assets with any deep venue",
