@@ -1,7 +1,7 @@
 {
  "asset": "USDC",
  "quote": "USDT",
- "updated": "2026-12-20T05:09:53.721Z",
+ "updated": "2026-12-20T12:26:42.331Z",
  "fx": {
   "USDINR": 92.668193
  },
@@ -10,24 +10,24 @@
    "id": "nonkyc",
    "name": "NonKYC.io",
    "kyc": false,
-   "ask": 1,
-   "bid": 0.99961,
+   "ask": 1.00179,
+   "bid": 0.99999,
    "feeRate": 0.002,
    "withdrawFee": 1,
    "withdrawNet": "TRC20/SOL/BEP20",
-   "volume24": 2636929.1,
+   "volume24": 1790249.15,
    "url": "https://nonkyc.io/market/USDC_USDT"
   },
   {
    "id": "binance",
    "name": "Binance",
    "kyc": true,
-   "ask": 1.00062,
-   "bid": 1.00062,
+   "ask": 1.00064,
+   "bid": 1.00064,
    "feeRate": 0.001,
    "withdrawFee": 2,
    "withdrawNet": "multi",
-   "volume24": 704986708,
+   "volume24": 451302770,
    "url": "https://www.binance.com/en/trade/USDC_USDT"
   },
   {
@@ -39,19 +39,19 @@
    "feeRate": 0.001,
    "withdrawFee": 2,
    "withdrawNet": "multi",
-   "volume24": 103293790,
+   "volume24": 62491512,
    "url": "https://www.bybit.com/trade/spot/USDC/USDT"
   },
   {
    "id": "okx",
    "name": "OKX",
    "kyc": true,
-   "ask": 1.0006,
-   "bid": 1.0006,
+   "ask": 1.00063,
+   "bid": 1.00063,
    "feeRate": 0.001,
    "withdrawFee": 2,
    "withdrawNet": "multi",
-   "volume24": 72708775,
+   "volume24": 40282444,
    "url": "https://www.okx.com/trade-spot/usdc-usdt"
   },
   {
@@ -98,10 +98,10 @@
    "id": "coindcx-inr",
    "name": "CoinDCX (INR)",
    "kyc": "IN-CKYC",
-   "ask": 99.89425,
-   "bid": 99.55,
-   "askVsFx": 1.0779777479852228,
-   "bidVsFx": 1.0742628811160697,
+   "ask": 99.66945,
+   "bid": 99.21886,
+   "askVsFx": 1.0755518886615172,
+   "bidVsFx": 1.0706894867368355,
    "feeRate": 0.002,
    "tds": 0.01,
    "volume24": 2264000,
