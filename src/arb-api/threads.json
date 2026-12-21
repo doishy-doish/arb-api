@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T23:37:31.078Z",
- "source": "auto-refresh 2026-12-20T23:37Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
+ "updated": "2026-12-21T05:47:03.952Z",
+ "source": "auto-refresh 2026-12-21T05:47Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
  "gasAssumptions": {
   "bsc": 0.05,
   "note": "CEX withdrawal/network fees are NOT in nets - verify per-coin fee at execution; $1 NonKYC USDT flat alone is 20% at $5, 2% at $50, 1% at $100.",
@@ -12,7 +12,7 @@
    "dir": "KB->NK",
    "buy": "KoinBX TRUMP/USDT ask (book VWAP)",
    "sell": "NonKYC TRUMP/USDT bid 0.75050",
-   "edgeBp": 29,
+   "edgeBp": 69,
    "edgeNote": "net of 0.25% KoinBX taker + 0.2% NonKYC taker, ex-transfer",
    "minGate": "8.87 TRUMP (~$9.90) KoinBX minWd - blocks $5",
    "doors": {
@@ -26,20 +26,20 @@
    "sizes": {
     "50": {
      "in": 50,
-     "net": "+0.14"
+     "net": "+0.35"
     },
     "100": {
      "in": 100,
-     "net": "+0.25"
+     "net": "+0.62"
     }
    }
   },
   {
    "id": "trump-dex-nk",
    "dir": "DEX->NK",
-   "buy": "Solana DEX TRUMP/USDC ~0.7422357319 ($5.3M pool)",
+   "buy": "Solana DEX TRUMP/USDC ~0.7413350735 ($5.3M pool)",
    "sell": "NonKYC TRUMP/USDT bid 0.75050",
-   "edgeBp": 61,
+   "edgeBp": 73,
    "edgeNote": "net of ~0.3% swap + $0.01 Solana gas x2 + 0.2% NonKYC taker; funds STAY on NonKYC (no $1 USDT withdrawal in stay-nets)",
    "minGate": "none known - dust-friendly Solana side",
    "doors": {
@@ -51,16 +51,16 @@
    "transferFee": "$0.01 Solana deposit, included in nets. $1 NonKYC USDT withdrawal shown separately.",
    "sizes": {
     "5": {
-     "stayNet": "+0.02",
-     "withdrawNet": "-0.98"
+     "stayNet": "+0.03",
+     "withdrawNet": "-0.97"
     },
     "50": {
-     "stayNet": "+0.29",
-     "withdrawNet": "-0.71"
+     "stayNet": "+0.36",
+     "withdrawNet": "-0.64"
     },
     "100": {
-     "stayNet": "+0.60",
-     "withdrawNet": "-0.40"
+     "stayNet": "+0.72",
+     "withdrawNet": "-0.28"
     }
    }
   }
@@ -87,9 +87,6 @@
    "PYTH +35bp ticker dies under VWAP at $50 (avg 0.06598 vs 0.06506 top)"
   ],
   "decayed": [
-   "CRV IX->NK decayed to -173bp",
-   "RENDER IX->NK decayed to -134bp",
-   "S IX->NK decayed to -89bp",
    "TRUMP KB->NK decayed to -77bp",
    "TRUMP DEX->NK decayed to -72bp",
    "CRV IX->NK decayed to -137bp",
@@ -106,7 +103,10 @@
    "CRV IX->NK decayed to -134bp",
    "RENDER IX->NK decayed to -90bp",
    "S IX->NK decayed to -184bp",
-   "CRV IX->NK decayed to -162bp"
+   "CRV IX->NK decayed to -162bp",
+   "RENDER IX->NK decayed to -116bp",
+   "S IX->NK decayed to -46bp",
+   "CRV IX->NK decayed to -147bp"
   ],
   "noExitMicros": [
    "Dex-Trade 11 micro-caps, no shared assets with any deep venue",
