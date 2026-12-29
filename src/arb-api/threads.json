@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T02:59:49.055Z",
- "source": "auto-refresh 2026-12-29T02:59Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
+ "updated": "2026-12-29T12:39:35.872Z",
+ "source": "auto-refresh 2026-12-29T12:39Z: NonKYC/KoinBX/Icrypex tickers + live books (IX RENDER/S/CRV, KB TRUMP) + Solana TRUMP pools; fail-closed on any fetch/parse error",
  "gasAssumptions": {
   "bsc": 0.05,
   "note": "CEX withdrawal/network fees are NOT in nets - verify per-coin fee at execution; $1 NonKYC USDT flat alone is 20% at $5, 2% at $50, 1% at $100.",
@@ -29,11 +29,6 @@
    "PYTH +35bp ticker dies under VWAP at $50 (avg 0.06598 vs 0.06506 top)"
   ],
   "decayed": [
-   "S IX->NK decayed to -46bp",
-   "TRUMP KB->NK decayed to -24bp",
-   "TRUMP DEX->NK decayed to -30bp",
-   "CRV IX->NK decayed to -4bp",
-   "RENDER IX->NK decayed to -160bp",
    "S IX->NK decayed to -83bp",
    "CRV IX->NK decayed to -110bp",
    "RENDER IX->NK decayed to 8bp",
@@ -48,7 +43,12 @@
    "S IX->NK decayed to -308bp",
    "TRUMP KB->NK decayed to -234bp",
    "TRUMP DEX->NK decayed to -213bp",
-   "CRV IX->NK decayed to -216bp"
+   "CRV IX->NK decayed to -216bp",
+   "RENDER IX->NK decayed to -321bp",
+   "S IX->NK decayed to -117bp",
+   "TRUMP KB->NK decayed to -176bp",
+   "TRUMP DEX->NK decayed to -138bp",
+   "CRV IX->NK decayed to -29bp"
   ],
   "noExitMicros": [
    "Dex-Trade 11 micro-caps, no shared assets with any deep venue",
